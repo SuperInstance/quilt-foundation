@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0A0A14"/>
+      <stop offset="100%" stop-color="#1A1A2E"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#064E3B"/>
+    </linearGradient>
+    <linearGradient id="core" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE5A0"/>
+      <stop offset="100%" stop-color="#FF6B1A"/>
+    </linearGradient>
+    <filter id="glow4">
+      <feGaussianBlur stdDeviation="2" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="640" height="320" fill="url(#bg)"/>
+  <!-- librarian's study: books on the left, fireplace on the right -->
+  <g fill="#3B82F6" opacity="0.4">
+    <rect x="20"  y="100" width="14" height="180"/>
+    <rect x="40"  y="80"  width="14" height="200"/>
+    <rect x="60"  y="110" width="14" height="170"/>
+    <rect x="80"  y="90"  width="14" height="190"/>
+    <rect x="100" y="100" width="14" height="180"/>
+  </g>
+  <text x="60" y="75" text-anchor="middle" fill="#3B82F6" font-family="ui-sans-serif,system-ui" font-size="9" font-style="italic">prior canon</text>
+  <text x="60" y="290" text-anchor="middle" fill="#3B82F6" font-family="ui-sans-serif,system-ui" font-size="9">100s of papers</text>
+  <!-- the forge (right side) -->
+  <g filter="url(#glow4)">
+    <ellipse cx="540" cy="220" rx="80" ry="40" fill="url(#core)" opacity="0.5"/>
+  </g>
+  <rect x="500" y="190" width="80" height="90" rx="4" fill="#1A1A2E" stroke="#FF6B1A" stroke-width="2"/>
+  <circle cx="540" cy="225" r="20" fill="#FF9A3C" opacity="0.7"/>
+  <circle cx="540" cy="225" r="10" fill="#FFE5A0"/>
+  <text x="540" y="295" text-anchor="middle" fill="#FF9A3C" font-family="ui-sans-serif,system-ui" font-size="9">5-opcode VM</text>
+  <!-- the director (center) -->
+  <g filter="url(#glow4)">
+    <circle cx="320" cy="160" r="55" fill="url(#ring)" opacity="0.4"/>
+  </g>
+  <circle cx="320" cy="160" r="40" fill="url(#ring)" stroke="#10B981" stroke-width="2"/>
+  <text x="320" y="155" text-anchor="middle" fill="#FFF" font-family="ui-sans-serif,system-ui" font-size="11" font-weight="bold">director.py</text>
+  <text x="320" y="170" text-anchor="middle" fill="#D1FAE5" font-family="ui-monospace,monospace" font-size="8">10 rounds</text>
+  <text x="320" y="183" text-anchor="middle" fill="#D1FAE5" font-family="ui-monospace,monospace" font-size="8">multi-model</text>
+  <!-- arrows: canon → director → forge -->
+  <g stroke="#FFE5A0" stroke-width="2" fill="none" opacity="0.7" marker-end="url(#arrow)">
+    <path d="M 115,180 Q 220,160 280,160"/>
+    <path d="M 360,160 Q 430,160 500,200"/>
+  </g>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0,0 L 10,5 L 0,10 Z" fill="#FFE5A0"/>
+    </marker>
+  </defs>
+  <!-- 2 model labels above director -->
+  <g font-family="ui-sans-serif,system-ui" font-size="9" fill="#A855F7">
+    <text x="280" y="100" text-anchor="middle">Hermes 405B</text>
+    <text x="360" y="100" text-anchor="middle">Qwen 72B</text>
+  </g>
+  <g stroke="#A855F7" stroke-width="1" fill="none" opacity="0.4" stroke-dasharray="2 2">
+    <path d="M 280,105 Q 300,130 320,140"/>
+    <path d="M 360,105 Q 340,130 320,140"/>
+  </g>
+  <!-- title -->
+  <text x="320" y="20" text-anchor="middle" fill="#FFE5A0" font-family="ui-sans-serif,system-ui" font-size="13" font-weight="600">THE LIBRARIAN'S FORGE</text>
+  <text x="320" y="35" text-anchor="middle" fill="#FF9A3C" font-family="ui-sans-serif,system-ui" font-size="9" font-style="italic">canon → director → VM</text>
+</svg>
