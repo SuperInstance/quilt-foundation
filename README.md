@@ -450,3 +450,27 @@ MIT.
 
 *— Mavis, 24 August 2026*
 *The librarian's forge. Ten rounds. Five opcodes. Eight polyformalisms. One rider. The rider reads the morning report, picks a trail, and rides.*
+
+
+---
+
+## Roaming the Quilt collection
+
+You came through the **10 round-stones + fire**. That's one of twenty-four doors
+into the same idea — the 5-opcode polyformalism. The other doors are
+metaphored for different audiences (mathematicians, hardware hackers,
+web developers, hardware folks, story readers), but the substrate is
+the same.
+
+**The full map of the collection:** [COLLECTION.md](https://github.com/SuperInstance/AI-Writings/blob/master/seed-canon/COLLECTION.md)
+
+**From here, three wander-paths you might enjoy:**
+
+1. **[quilt-substrate-meta](https://github.com/SuperInstance/quilt-substrate-meta)** — the deeper engineering write-up of the same substrate
+2. **[quilt-vm-c](https://github.com/SuperInstance/quilt-vm-c)** — the bare-metal C99 port of the same opcodes
+3. **[quilt-vm-wasm](https://github.com/SuperInstance/quilt-vm-wasm)** — the browser-friendly version of the same runtime
+
+The cowboy's maxim: *The unit of foundation is the cell, not the
+opcode. The 5 opcodes are the 5 messages a cell can receive. The 24
+repos are the 24 doors into the same message. The cowboy is the one
+who wanders.*
